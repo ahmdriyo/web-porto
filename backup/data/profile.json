@@ -1,0 +1,124 @@
+{
+  "name": "Ahmad Riyo Kusuma",
+  "shortName": "Ahmad Riyo",
+  "handle": "ahmd_riyo",
+  "greeting": "Hello I'm",
+  "role": "Full Stack Developer",
+  "heroBio": "I am a Full Stack Developer with 2+ years of experience delivering end-to-end web applications across both professional and freelance environments. With a Bachelor's degree in Informatics Engineering, my expertise spans frontend and backend engineering, DevOps workflows, and AI integration. I focus on translating business requirements into scalable, practical solutions while ensuring smooth deployment and production reliability.",
+  "about": {
+    "title": "About me",
+    "description": "My journey began in 2022 as a Front-End Web Developer. In late 2023, I expanded my learning into mobile development. Over the past two years, I have returned to deeply focus on web development and advanced into full-stack development. I’m passionate about technology and innovation, and coding has become more than just a skill it's a craft I continuously sharpen. This drive keeps me learning, building, and striving to become a reliable and impactful software engineer.",
+    "info": [
+      {
+        "label": "Name",
+        "value": "Ahmad Riyo Kusuma"
+      },
+      {
+        "label": "Phone",
+        "value": "082154940857"
+      },
+      {
+        "label": "Experience",
+        "value": "+ 3 Years Journey as a Software Developer"
+      },
+      {
+        "label": "Email",
+        "value": "ahmadriyo.tbn@gmial.com"
+      },
+      {
+        "label": "Nationality",
+        "value": "Indonesia"
+      }
+    ]
+  },
+  "contact": {
+    "phone": "(+62) 821 5494 0857",
+    "phoneIntl": "+62-821-5494-0857",
+    "email": "ahmadriyo.tbn@gmail.com",
+    "address": "Banjarmasin, Kalimantan Selatan",
+    "location": {
+      "city": "Banjarmasin",
+      "region": "Kalimantan Selatan",
+      "country": "Indonesia"
+    },
+    "form": {
+      "provider": "EmailJS (package emailjs-com)",
+      "serviceId": "service_xfkzbb9",
+      "templateId": "template_0jgp5yz",
+      "publicKey": "lUmiAtPDtKTSSUNS9",
+      "fields": [
+        "firstname",
+        "lastname",
+        "email",
+        "phone",
+        "message"
+      ]
+    }
+  },
+  "cvUrl": "https://drive.google.com/drive/folders/1l5kMiaBAmzvIqE0yyexBJ_PbbfZcfLxL?usp=sharing",
+  "socials": [
+    {
+      "key": "github",
+      "label": "GitHub",
+      "icon": "FaGithub",
+      "iconPackage": "react-icons/fa",
+      "url": "https://github.com/ahmdriyo"
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "icon": "FaLinkedinIn",
+      "iconPackage": "react-icons/fa",
+      "url": "https://www.linkedin.com/in/ahmd-riyo/"
+    },
+    {
+      "key": "facebook",
+      "label": "Facebook",
+      "icon": "FaFacebook",
+      "iconPackage": "react-icons/fa",
+      "url": "https://web.facebook.com/profile.php?id=100027316463821"
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "icon": "FaInstagram",
+      "iconPackage": "react-icons/fa",
+      "url": "https://www.instagram.com/ahmd_riyo/?hl=id"
+    }
+  ],
+  "stats": [
+    {
+      "value": 2,
+      "suffix": "+",
+      "label": "Years Journey as a Software Developer"
+    },
+    {
+      "value": 18,
+      "suffix": "+",
+      "label": "Independent & Real project completed"
+    }
+  ],
+  "seo": {
+    "siteUrl": "https://web-porto-ahmadriyo.vercel.app/",
+    "title": "Ahmad Riyo - Full Stack Developer Portfolio",
+    "titleTemplate": "%s | Ahmad Riyo",
+    "description": "Personal portfolio website of Ahmad Riyo, a Full Stack Developer from Banjarmasin, Indonesia. Showcasing web development projects, skills in Next.js, React, TypeScript, and more.",
+    "ogDescription": "Personal portfolio website showcasing web development projects and skills in Next.js, React, TypeScript, and modern web technologies.",
+    "siteName": "Ahmad Riyo Portfolio",
+    "locale": "id_ID",
+    "keywords": [
+      "Ahmad Riyo",
+      "Full Stack Developer",
+      "Web Developer",
+      "Next.js Developer",
+      "React Developer",
+      "TypeScript",
+      "Portfolio",
+      "Banjarmasin",
+      "Indonesia",
+      "Frontend Developer",
+      "Backend Developer"
+    ],
+    "ogImage": "assets/profile.png"
+  }
+}

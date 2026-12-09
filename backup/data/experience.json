@@ -1,0 +1,66 @@
+{
+  "title": "My Experience",
+  "description": "This is my real experience in the world of work, both when collaborating in a team and individually.",
+  "items": [
+    {
+      "order": 1,
+      "type": "Freelance",
+      "position": "Full-Stack Web Developer",
+      "company": "PT Digicorp Teknologi Indonesia",
+      "location": "Cilandak, Jakarta, Indonesia",
+      "duration": "2026 Apr – 2026 Jun",
+      "project": "AviationHub - Website providing Aviation information news and aviation ebook sales",
+      "descriptionHtml": "<div style=\"padding-left: 10px;\">\n  <div>\n    <h2 style=\"font-weight: 600; color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\">\n      AviationHub\n    </h2>\n    <p>\n      <strong>Description:</strong> Developing a digital platform for aviation e-book sales, blog article management, newsletter services, and admin dashboard management.\n    </p>\n    <p><strong>Responsibilities and Achievements:</strong></p>\n    <ul style=\"list-style: disc; padding-left: 20px;\">\n      <li>Managed end-to-end application development, from requirements planning, project setup, task allocation, implementation, testing, and production deployment.</li>\n      <li>Handled the majority of frontend development using Next.js, TypeScript, Tailwind CSS, and Shadcn UI, and contributed to backend and database integration.</li>\n      <li>Developed features for the e-book catalog, blog, newsletter, authentication, transactions, and user and admin dashboards.</li>\n      <li>Collaborated with backend developers on API development, database management, and asset storage.</li>\n      <li>Handled production configuration, application deployment, domain installation, and bug resolution.</li>\n    </ul>\n    <p>\n      <strong>Technology:</strong> Next.js, TypeScript, Tailwind CSS, Shadcn UI, Supabase, Prisma ORM, Cloudflare R2, REST API, Midtrans\n    </p>\n  </div>\n</div>"
+    },
+    {
+      "order": 2,
+      "type": "Internship",
+      "position": "Full-Stack Web Developer",
+      "company": "PT Indi Teknokreasi Internasional",
+      "location": "Jakarta Timur, Indonesia",
+      "duration": "2025 Aug - 2025 Dec",
+      "project": "National Civil Servant Assessment System",
+      "descriptionHtml": "<div style=\"padding-left: 10px;\">\n  <div>\n    <h2 style=\"font-weight: 600; color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\">\n      National Civil Servant Performance Assessment System\n    </h2>\n    <p>\n      <strong>Description:</strong> Developing a national-level ASN performance assessment web application with a multi-role architecture and access-based verification workflow, including integration of hundreds of internal and external API endpoints for authentication, data synchronization, and notification.\n    </p>\n    <p><strong>Responsibilities and Achievements:</strong></p>\n    <ul style=\"list-style: disc; padding-left: 20px;\">\n      <li>Selected as Best of the Best Fullstack Developer from 42 Impact Internship Program participants from various universities in Indonesia.</li>\n      <li>Set up project structure and application development standards.</li>\n      <li>Develop dashboards and assessment pages for 9 out of 11 user roles.</li>\n      <li>Implement assessment, verification, and approval workflows in accordance with business rules.</li>\n      <li>Integrate APIs for authentication, data synchronization, and real-time notifications.</li>\n      <li>Refactor code and standardize components to maintain maintainability and scalability.</li>\n    </ul>\n    <p>\n      <strong>Technology:</strong> Astro, React.js, TypeScript, Tailwind CSS, Tanstack Query, Golang, REST API\n    </p>\n  </div>\n</div>"
+    },
+    {
+      "order": 3,
+      "type": "Freelance",
+      "position": "Front-End Developer",
+      "company": "PT. Healstation Indonesia",
+      "location": "South Korea",
+      "duration": "2025 Jan - 2025 Juni",
+      "project": "Dacapo",
+      "descriptionHtml": "<div style=\"padding-left: 10px;\">\n          <h4 style=\"font-weight: 600;  color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\">\n            Dacapo\n          </h4>\n          <p><strong>Description: Dacapo is an e-learning website that provides training for South Korean pilots.</strong> </p>\n          <p><strong>Achievement:</strong></p>\n          <ul style=\"list-style: disc; padding-left: 20px;\">\n            <li>Developed responsive user interfaces using <strong>Next.js App Router</strong> and <strong>SCSS</strong> for optimal performance.</li>\n            <li>Collaborated with backend and design teams to implement user-friendly flows for onboarding and account access.</li>\n            <li>Implemented <strong>state management</strong> and <strong>secure form handling</strong> to improve overall user experience.</li>\n            <li>Integrated four login methods: <strong>Apple</strong>, <strong>Naver</strong>, <strong>Google</strong>, and <strong>Kakao</strong>, providing flexible and localized authentication options for Korean users.</li>\n            <li>Connected and configured <strong>TossPayments</strong>, a popular Korean payment gateway, to support seamless online transactions.</li>\n          </ul>\n          <p><strong>Technologies:</strong> Next.js, Tanstack Query, TypeScript, Antd, Sass</p>\n        </div>"
+    },
+    {
+      "order": 4,
+      "type": "Internship",
+      "position": "Full-Stack Web Developer",
+      "company": "Cv. Tarkiz Paz Banua",
+      "location": "Banjarbaru, Indonesia",
+      "duration": "2024 Oct - 2024 Nov",
+      "project": "ACP Website Application,KPI Website Application, Attendance System on Islamic Boarding School",
+      "descriptionHtml": "<div style=\"padding-left: 10px;\">\n          <div >\n            <h2 style=\"font-weight: 600; color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\">ACP Website Application Development</h2>\n            <p><strong>Description:</strong> Developing features for companies engaged in road construction, especially asphalt material management.</p>\n            <p><strong>Achievement:</strong></p>\n            <ul style=\"list-style: disc; padding-left: 20px;\">\n              <li>Create a calculator feature to calculate asphalt material requirements efficiently.</li>\n              <li>Convert web applications to mobile applications using Capacitor to improve user accessibility.</li>\n            </ul>\n            <p><strong>Technologies:</strong> React.js (TypeScript), Tailwind CSS, Capacitor</p>\n          </div>\n          <div style=\"margin-top: 12px\">\n            <h4 style=\"font-weight: 600;  color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\">Development of Assessment Features on the KPI Website</h4>\n            <p><strong>Description:</strong> Adding student assessment features to the attendance and assessment management system used by vocational schools in Banjarbaru.</p>\n            <p><strong>Achievement:</strong></p>\n            <ul style=\"list-style: disc; padding-left: 20px;\">\n              <li>Building features to manage and display student grades dynamically.</li>\n              <li>Integrating backend to store assessment data securely using Golang and MySQL.</li>\n            </ul>\n            <p><strong>Technologies:</strong> React.js (TypeScript), Golang, MySQL</p>\n          </div>\n          <div style=\"margin-top: 12px\">\n            <h4 style=\"font-weight: 600;  color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\">Improvement of Attendance System on Islamic Boarding School Website</h4>\n            <p><strong>Description:</strong> Making improvements to the attendance system used by one of the Islamic boarding schools in Banjarbaru.</p>\n            <p><strong>Achievement:</strong></p>\n            <ul style=\"list-style: disc; padding-left: 20px;\">\n              <li>Improve the appearance of attendance results to make them more informative and easier for users to understand.</li>\n              <li>Addressed the issue of student photo profiles not appearing by fixing the backend and frontend logic.</li>\n            </ul>\n            <p><strong>Technologies:</strong> React.js (TypeScript), Golang, MySQL</p>\n          </div>\n        </div>"
+    },
+    {
+      "order": 5,
+      "type": "Freelance",
+      "position": "Frontend Developer",
+      "company": "-",
+      "location": "South Korea",
+      "duration": "2025 Oct - 2025 Des",
+      "project": "Admin Dashboard Rocket Deli",
+      "descriptionHtml": "<div style=\"padding-left: 10px;\">\n          <h4 style=\"font-weight: 600;  color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\"\">\n            Admin Dashboard Rocket Deli\n          </h4>\n          <p><strong>Description: Rocket Deli Admin Dashboard is a web-based administration system for managing South Korean restaurant operations.</strong> </p>\n          <ul style=\"list-style: disc; padding-left: 20px;\">\n            <li>Developed an admin dashboard for menu management, orders, transactions, and operational data.</li>\n            <li>Building an organized data structure and display to support daily restaurant operations.</li>\n            <li>Implementing form validation and data flow to ensure more accurate admin input.</li>\n            <li>Integrating APIs for real-time data management.</li>\n          </ul>\n          <p><strong>Technologies:</strong> Next.js, Tanstack Query, TypeScript, Tailwind CSS, Shadcn</p>\n        </div>"
+    },
+    {
+      "order": 6,
+      "type": "Freelance",
+      "position": "Full-Stack Web Developer",
+      "company": "-",
+      "location": "Banjarmasin, Indonesia",
+      "duration": "2024 Aug - 2024 Sep",
+      "project": "Transportation Management Application",
+      "descriptionHtml": "<div style=\"padding-left: 10px;\">\n          <h4 style=\"font-weight: 600;  color: #0ed145; font-size: 1.1rem; margin-bottom: 4px;\"\">\n            Transportation Management Application\n          </h4>\n          <ul style=\"list-style: disc; padding-left: 20px;\">\n            <li>Create and develop websites for private clients, including friends and associates.</li>\n            <li>Implementing technologies such as <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>Next.js</strong>, <strong>Tailwind</strong>, and <strong>Firebase</strong> to build responsive and dynamic        websites.</li>\n            <li>Manage the entire project development cycle from design, coding, testing, to deployment.</li>\n          </ul>\n          <p><strong>Technologies:</strong> Next.js, Firebase, TypeScript, Tailwind CSS</p>\n        </div>"
+    }
+  ]
+}

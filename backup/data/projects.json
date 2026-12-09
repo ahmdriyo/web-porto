@@ -1,0 +1,355 @@
+[
+  {
+    "order": 1,
+    "title": "Dacapo (Elerning from korea)",
+    "category": "Web App",
+    "description": "Dacapo is an e-learning platform from Korea specifically designed for pilot learning. This application provides exam features, daily quizzes, and an interactive learning system. Dacapo supports four login methods, namely Google, Naver, Apple, and Kakao. In addition, integration with TossPayments allows users to make payments easily and securely.",
+    "stack": [
+      "Next js",
+      "SCSS",
+      "Typescript",
+      "Firebase",
+      "Tanstack Query",
+      "Tiptap",
+      "Antd",
+      "Tosspayments",
+      "Excalidraw",
+      "Ckeditor"
+    ],
+    "image": "assets/project/dacapo.png",
+    "demo": null,
+    "github": null
+  },
+  {
+    "order": 2,
+    "title": "AviationHub – Aviation Information Hub",
+    "category": "Web App",
+    "description": "AviationHub is a comprehensive aviation information hub that provides real-time data and insights about flights, airports, and aviation industry updates. sales ebooks, and aviation newsletter. The platform is designed to cater to aviation enthusiasts, professionals, and travelers seeking accurate and up-to-date information about the aviation sector.",
+    "stack": [
+      "Next.js",
+      "Resend",
+      "Prisma",
+      "Supabase",
+      "R2 Cloudflare",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn",
+      "Axios",
+      "TanStack Query",
+      "Zod"
+    ],
+    "image": "assets/project/avationhub.png",
+    "demo": "https://www.aviationhub.id/",
+    "github": null
+  },
+  {
+    "order": 3,
+    "title": "CleanForge",
+    "category": "Web App",
+    "description": "CleanForge is a professional cleaning service platform that connects customers with reliable cleaning solutions for homes and offices. The website features service catalogs, online booking, pricing information, and customer testimonials with a clean and trustworthy user interface.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "GCP",
+      "Firebase",
+      "Shadcn",
+      "Genai"
+    ],
+    "image": "assets/project/cleanforge.png",
+    "demo": "https://clean-forge-eta.vercel.app/",
+    "github": null
+  },
+  {
+    "order": 4,
+    "title": "Wonderful Derawan",
+    "category": "Web App",
+    "description": "Wonderful Derawan is a tourism promotion website dedicated to showcasing the natural beauty of Derawan Islands. The platform presents destination highlights, tour packages, accommodations, and travel information with immersive visuals and interactive maps to inspire travelers to explore the islands.",
+    "stack": [
+      "React JS",
+      "TypeScript",
+      "Tailwind CSS",
+      "Axios",
+      "Shadcn",
+      "Tanstack",
+      "Cloudflare",
+      "Hono JS",
+      "SQLite"
+    ],
+    "image": "assets/project/derawan.png",
+    "demo": "https://www.wonderfulderawan.com/",
+    "github": null
+  },
+  {
+    "order": 5,
+    "title": "Arka Studio",
+    "category": "Web App",
+    "description": "Arka Studio is a modern architecture and interior studio website showcasing services, and studio profile with elegant, minimalist design. The platform highlights project galleries, team information, and client collaboration features to strengthen the studio's digital presence and branding.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "shadcn"
+    ],
+    "image": "assets/project/arka-studio.png",
+    "demo": "https://arka-studio.tech/",
+    "github": null
+  },
+  {
+    "order": 6,
+    "title": "Bot Sales AI",
+    "category": "Web App",
+    "description": "Bot Sales AI is an AI-powered sales assistant platform designed to automate customer interaction, lead qualification, and sales conversion. Integrated with LLM and real-time chat capabilities, it helps businesses increase efficiency in handling inquiries and closing sales automatically.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "AI / LLM",
+      "Prisma",
+      "Supabase"
+    ],
+    "image": "assets/project/bot-sales-ai.png",
+    "demo": "https://dashboard.arka-studio.tech/",
+    "github": null
+  },
+  {
+    "order": 7,
+    "title": "Showroom Kita – Car Showroom themed with AI Assistant",
+    "category": "Web App",
+    "description": "Our Showroom is a web-based car showroom application that provides detailed information on various vehicle models, specifications, and prices. The platform allows users to browse various car categories, view images, access comprehensive details, and use AI Assistant features to help make informed purchasing decisions. The application uses Google Sheets as a database to store and manage showroom and vehicle data.",
+    "stack": [
+      "Next.js",
+      "Gemini AI Model",
+      "Spreadsheet for Database",
+      "R2 Cloudflare",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn",
+      "Axios",
+      "TanStack Query"
+    ],
+    "image": "assets/project/showroom1.png",
+    "demo": "https://showroom-kita.vercel.app/",
+    "github": null
+  },
+  {
+    "order": 8,
+    "title": "Showroom Kita – Car Showroom themed Luxury Dark Automotive and with price comparison and installment simulation features.",
+    "category": "Web App",
+    "description": "Our Showroom is a web-based car showroom application that provides detailed information on various vehicle models, specifications, and prices. The platform allows users to browse various car categories, view images, access comprehensive details, and use AI Assistant features to help make informed purchasing decisions. The application uses Google Sheets as a database to store and manage showroom and vehicle data.",
+    "stack": [
+      "Next.js",
+      "Gemini AI Model",
+      "Spreadsheet for Database",
+      "R2 Cloudflare",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn",
+      "Axios",
+      "TanStack Query"
+    ],
+    "image": "assets/project/showroom2.png",
+    "demo": "https://showroom-kita-2.vercel.app/",
+    "github": null
+  },
+  {
+    "order": 9,
+    "title": "Showroom Kita – Classic Clean Car Showroom with Price Comparison and Installment Simulation.",
+    "category": "Web App",
+    "description": "Showroom Kita is a web-based car showroom application with a classic and clean design that provides detailed information about various vehicle models, specifications, and prices. Users can browse car categories, view vehicle images, compare prices, access complete vehicle details, and calculate installment simulations. The application uses Google Sheets as a database to store and manage showroom and vehicle data.",
+    "stack": [
+      "Next.js",
+      "Spreadsheet for Database",
+      "R2 Cloudflare",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn",
+      "Axios",
+      "TanStack Query"
+    ],
+    "image": "assets/project/showroom3.png",
+    "demo": "https://showroom-kita-3.vercel.app/",
+    "github": null
+  },
+  {
+    "order": 10,
+    "title": "SIPINTER – National ASN Assessment System",
+    "category": "Web App",
+    "description": "SIPINTER is a national-scale web application designed to manage the Indonesian Civil Servant assessment process with high system complexity. The platform supports 11 distinct user roles, each with different permissions, responsibilities, and workflows. It handles end-to-end assessment processes including submission, multi-level verification, approval, rejection, and monitoring. The system features structured assessment pages, role-based dashboards, dynamic form validation, clear status indicators, controlled access based on roles, and data export functionality to ensure accuracy, transparency, and consistency in national ASN evaluations.",
+    "stack": [
+      "Astro",
+      "React",
+      "Golang",
+      "TypeScript",
+      "Tailwind CSS",
+      "Axios",
+      "TanStack Query",
+      "Zod"
+    ],
+    "image": "assets/project/sipinter-bkn.png",
+    "demo": null,
+    "github": null
+  },
+  {
+    "order": 11,
+    "title": "Hand Gesture Navigation using MediaPipe & Real-Time AI Detection",
+    "category": "Web App",
+    "description": "This website is an interactive project that allows users to navigate pages using hand gestures in real-time, with the help of MediaPipe technology and AI to improve detection accuracy. Built using React, Next.js, and Tailwind CSS, and supported by GitHub Copilot Pro and a free domain from the GitHub Student Pack, this project aims to be a case study in the application of gesture recognition and human-computer interaction (HCI) on the modern web.",
+    "stack": [
+      "Next js",
+      "Tailwind",
+      "Typescript",
+      "Zustand",
+      "React Icons",
+      "Mediapipe"
+    ],
+    "image": "assets/project/hand-gestur.png",
+    "demo": null,
+    "github": "https://github.com/ahmdriyo/navigation-hand-gesture-recognition"
+  },
+  {
+    "order": 12,
+    "title": "Admin Dashboard Rocket Deli",
+    "category": "Web App",
+    "description": "Admin Dashboard Rocket Deli is a web-based administration system designed to manage a South Korean restaurant efficiently. It allows administrators to handle menu management, orders, transactions, and operational data through a structured and user-friendly dashboard to support daily restaurant operations.",
+    "stack": [
+      "Next js",
+      "Tailwind",
+      "Typescript",
+      "Axios",
+      "Tanstack",
+      "Lucide React",
+      "Zod"
+    ],
+    "image": "assets/project/admin-dashboard.png",
+    "demo": null,
+    "github": null
+  },
+  {
+    "order": 13,
+    "title": "KapalIndo",
+    "category": "Web App",
+    "description": "KapalIndo is a web application designed to provide comprehensive information about ships in Indonesia. This platform offers detailed data on various types of vessels, including passenger ships, cargo ships, and fishing boats. Users can access information such as ship specifications, ownership details, registration status, and operational history. KapalIndo serves as a valuable resource for maritime professionals, researchers, and anyone interested in the Indonesian shipping industry.",
+    "stack": [
+      "Astro JS",
+      "React JS",
+      "Vue JS",
+      "Tailwind",
+      "Typescript"
+    ],
+    "image": "assets/project/kapalindo.png",
+    "demo": "https://kapalindo-nusantara.vercel.app",
+    "github": null
+  },
+  {
+    "order": 14,
+    "title": "Sistem Pendukung Keputusan Pemilihan Perumahan Terbaik",
+    "category": "Web App",
+    "description": "This project is a web-based application designed to assist users in determining the most ideal housing options based on several assessment criteria such as price, distance to the city center, amenities, and transportation access. The system utilizes the Simple Additive Weighting (SAW) method, a weighted summation method widely used in multi-criteria decision-making (MCDM).",
+    "stack": [
+      "Next js",
+      "Tailwind",
+      "Typescript",
+      "Axios",
+      "Mysql",
+      "Radix UI",
+      "Prisma",
+      "Jspdf Autotable"
+    ],
+    "image": "assets/project/spk-saw.png",
+    "demo": null,
+    "github": "https://github.com/ahmdriyo/spk-saw-perumahan2"
+  },
+  {
+    "order": 15,
+    "title": "Sistem Informasi Transportasi Kalsel",
+    "category": "Web App",
+    "description": "South Kalimantan Transportation Information System is a website that provides complete information about transportation in the South Kalimantan region. This application is equipped with a geographic map feature (GeoMap) that displays terminal locations, as well as interactive navigation using gesture recognition, allowing users to navigate pages with just hand movements in real-time.",
+    "stack": [
+      "Next js",
+      "Tailwind",
+      "Typescript",
+      "Antd",
+      "Supabase",
+      "Mediapipe",
+      "Prisma",
+      "Leaflet"
+    ],
+    "image": "assets/project/simt.png",
+    "demo": "https://sistem-informasi-transportasi.vercel.app/",
+    "github": "https://github.com/ahmdriyo/next-js-admin-template"
+  },
+  {
+    "order": 16,
+    "title": "Mahakreatif Studio",
+    "category": "Web App",
+    "description": "Mahakreatif Studio is a freelance platform specifically for students, designed while participating in the Independent Campus Entrepreneurship (WMK) program. This website is a creative platform for students to offer digital services or projects, build portfolios, and connect with potential clients professionally and easily.",
+    "stack": [
+      "Next js",
+      "Tailwind",
+      "Typescript",
+      "Mantine",
+      "Supabase",
+      "Prisma",
+      "Tiptap",
+      "Framer Motion",
+      "Midtrans"
+    ],
+    "image": "assets/project/Mahakreatif.png",
+    "demo": null,
+    "github": "https://github.com/ahmdriyo/Fullstack-MahaKreatif"
+  },
+  {
+    "order": 17,
+    "title": "Website Trayek Angkutan Umum.",
+    "category": "Web App",
+    "description": "Public Transportation Route Website is a web-based platform that provides route information for various types of public transportation. This website is designed to make it easier to see available transportation routes, especially in areas with many transportation options.",
+    "stack": [
+      "Html",
+      "Css",
+      "Javascript",
+      "Tailwind",
+      "Next Js",
+      "Firebase"
+    ],
+    "image": "assets/project/angkutan.png",
+    "demo": "https://web-angkutan.vercel.app/",
+    "github": "https://github.com/ahmdriyo/web-angkutan.git"
+  },
+  {
+    "order": 18,
+    "title": "Web GIS Kampus di Barito Kuala.",
+    "category": "Web App",
+    "description": "Web GIS Campus in Barito Kuala is a website based on Geographic Information System (GIS) that displays details of campuses in the Barito Kuala area. This application is equipped with an interactive map that marks the location of each campus accurately using markers.",
+    "stack": [
+      "Html",
+      "Css",
+      "Javascript",
+      "React Js",
+      "Firebase",
+      "Openstreetmap",
+      "Leaflet"
+    ],
+    "image": "assets/project/gis.png",
+    "demo": "https://web-gis-kampusbaritokuala.vercel.app/",
+    "github": "https://github.com/ahmdriyo/web_sig_baritokuala.git"
+  },
+  {
+    "order": 19,
+    "title": "Website Trayek Kereta.",
+    "category": "Web App",
+    "description": "Train Track Website is an informative website that displays train routes or tracks. Users can see the train tracks visually and clearly, helping in planning a trip or simply recognizing the available train transportation network.",
+    "stack": [
+      "Html",
+      "Css",
+      "TypeScript",
+      "Tailwind",
+      "Next Js",
+      "Firebase"
+    ],
+    "image": "assets/project/kereta.png",
+    "demo": "https://web-kereta.vercel.app/",
+    "github": "https://github.com/ahmdriyo/web-angkutan"
+  }
+]

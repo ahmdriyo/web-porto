@@ -1,0 +1,45 @@
+{
+  "colors": {
+    "primary": "#1c1c22",
+    "accent": "#00ff99",
+    "accentHover": "#00e187",
+    "card": "#232329",
+    "cardAlt": "#27272c",
+    "cardBorder": "#2e2e38",
+    "highlight": "#0ed145"
+  },
+  "font": {
+    "family": "JetBrains Mono",
+    "source": "next/font/google",
+    "weights": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800"
+    ]
+  },
+  "background": {
+    "css": "linear-gradient(to right, #000000 1px, transparent 1px), linear-gradient(to bottom, #000000 1px, transparent 1px)",
+    "size": "80px 80px",
+    "note": "Grid hitam 80px di atas warna primary"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "780px",
+    "lg": "960px",
+    "xl": "1200px"
+  },
+  "container": {
+    "center": true,
+    "padding": "15px"
+  },
+  "typography": {
+    "h1": "text-[48px] xl:text-[40px] leading-[1.1] font-semibold",
+    "h2": "text-[36px] xl:text-[38px] leading-[1.1] font-semibold",
+    "h3": "text-[20px] xl:text-[24px] leading-[1.1] font-semibold"
+  }
+}
