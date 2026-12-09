@@ -1,0 +1,30 @@
+[
+  {
+    "num": "01",
+    "title": "Full Stack Developer",
+    "description": "Experienced in building modern web applications using HTML5, CSS3, SCSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Vue.js, Astro, NestJS, Hono JS, Express, Go, Laravel, and API integration.",
+    "icon": "IoIosDesktop",
+    "iconPackage": "react-icons/io"
+  },
+  {
+    "num": "02",
+    "title": "DevOps",
+    "description": "Skilled in managing deployment pipelines, containerization, and cloud environments to ensure scalable, secure, and reliable application delivery.",
+    "icon": "FaServer",
+    "iconPackage": "react-icons/fa"
+  },
+  {
+    "num": "03",
+    "title": "AI Engineer",
+    "description": "Capable of integrating AI capabilities, Large Language Models (LLMs), and intelligent API workflows into modern applications to drive innovation and automation.",
+    "icon": "BsStars",
+    "iconPackage": "react-icons/bs"
+  },
+  {
+    "num": "04",
+    "title": "UI/UX",
+    "description": "Able to design clean and user-focused interfaces using Figma and Canva to enhance product usability.",
+    "icon": "MdDesignServices",
+    "iconPackage": "react-icons/md"
+  }
+]

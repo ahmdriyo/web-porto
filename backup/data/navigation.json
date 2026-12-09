@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Home",
+    "path": "#home",
+    "id": "home"
+  },
+  {
+    "name": "Skills",
+    "path": "#skills",
+    "id": "skills"
+  },
+  {
+    "name": "Resume",
+    "path": "#resume",
+    "id": "resume"
+  },
+  {
+    "name": "Projects",
+    "path": "#projects",
+    "id": "projects"
+  },
+  {
+    "name": "Contact",
+    "path": "#contact",
+    "id": "contact"
+  }
+]

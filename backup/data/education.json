@@ -1,0 +1,18 @@
+{
+  "title": "My Education",
+  "description": "This is my education history.",
+  "items": [
+    {
+      "institution": "SMAN 1 ALALAK",
+      "study": "IPA",
+      "duration": "2019 - 2022",
+      "gpa": null
+    },
+    {
+      "institution": "UNISKA MAB",
+      "study": "TEKNIK INFORMATIKA",
+      "duration": "2022 - 2026",
+      "gpa": "IPK 3.82"
+    }
+  ]
+}

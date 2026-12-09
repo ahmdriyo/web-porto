@@ -1,0 +1,115 @@
+{
+  "title": "My Skills",
+  "items": [
+    {
+      "name": "HTML5",
+      "icon": "FaHtml5",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "CSS3",
+      "icon": "FaCss3Alt",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "Sass / SCSS",
+      "icon": "SiSass",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "FaJs",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "SiTypescript",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "React",
+      "icon": "FaReact",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "Next.js",
+      "icon": "SiNextdotjs",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Astro",
+      "icon": "SiAstro",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "SiTailwindcss",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Node.js",
+      "icon": "FaNodeJs",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "NestJS",
+      "icon": "SiNestjs",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Laravel",
+      "icon": "SiLaravel",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "SiMongodb",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "MySQL",
+      "icon": "SiMysql",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "SiPostgresql",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Git",
+      "icon": "FaGitAlt",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "GitHub Actions",
+      "icon": "SiGithubactions",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Docker",
+      "icon": "FaDocker",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "AWS",
+      "icon": "FaAws",
+      "iconPackage": "react-icons/fa"
+    },
+    {
+      "name": "Supabase",
+      "icon": "SiSupabase",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Firebase",
+      "icon": "SiFirebase",
+      "iconPackage": "react-icons/si"
+    },
+    {
+      "name": "Figma",
+      "icon": "FaFigma",
+      "iconPackage": "react-icons/fa"
+    }
+  ]
+}

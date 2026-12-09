@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
@@ -14,6 +14,7 @@ const Navbar = () => {
   const [activeTab, setActiveTab] = useState("home");
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
+  const pendingScrollId = useRef<string | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -37,21 +38,38 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const scrollToSection = (id: string) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const headerOffset = 72;
+    const top = el.getBoundingClientRect().top + window.scrollY - headerOffset;
+    window.scrollTo({ top, behavior: "smooth" });
+  };
+
   const handleNavClick = (
     e: React.MouseEvent<HTMLAnchorElement>,
     path: string,
   ) => {
     e.preventDefault();
     const id = path.replace("#", "");
-    const el = document.getElementById(id);
-    if (el) {
-      const headerOffset = 72;
-      const top = el.offsetTop - headerOffset;
-      window.scrollTo({ top, behavior: "smooth" });
-      history.pushState(null, "", path);
-      setActiveTab(id);
+    if (!document.getElementById(id)) return;
+    history.pushState(null, "", path);
+    setActiveTab(id);
+
+    if (isMobileOpen) {
+      // Closing the menu in the same tick cancels a smooth scroll in the
+      // browser, so scroll only after the menu's exit animation finishes.
+      pendingScrollId.current = id;
       setIsMobileOpen(false);
+    } else {
+      scrollToSection(id);
     }
+  };
+
+  const handleMenuExitComplete = () => {
+    const id = pendingScrollId.current;
+    pendingScrollId.current = null;
+    if (id) scrollToSection(id);
   };
 
   return (
@@ -154,7 +172,7 @@ const Navbar = () => {
       </nav>
 
       {/* Mobile menu */}
-      <AnimatePresence>
+      <AnimatePresence onExitComplete={handleMenuExitComplete}>
         {isMobileOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
