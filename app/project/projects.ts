@@ -92,6 +92,55 @@ export const projects = [
   },
   {
     category: "Web App",
+    title: "CCTV AI Dashboard – Smart Security Monitoring",
+    description:
+      "CCTV AI Dashboard turns motion photos from a DVR into searchable security events. Each event is read twice by an AI vision model, filtered by rules written in plain Indonesian, and reported to Discord with a photo, caption, and confidence score. The dashboard lets admins search past events, correct AI results to measure accuracy, test rule changes on past events before saving them, and view analytics such as busy hours and vehicles per day.",
+    stack: [
+      { name: "Next.js" },
+      { name: "TypeScript" },
+      { name: "AI Vision / LLM" },
+      { name: "SQLite" },
+      { name: "Drizzle ORM" },
+      { name: "Discord Bot" },
+      { name: "VPS" },
+    ],
+    image: "/assets/project/cctv-bot.png",
+    demo: "https://cctv.arka-studio.tech/",
+  },
+  {
+    category: "Automation",
+    title: "Job Agent – AI Job Finder Bot for Discord",
+    description:
+      "Job Agent is a Discord bot that finds relevant job openings every morning at 08:00 WITA, or on demand with the /loker command. It reads a candidate profile, uses an LLM to write search queries, searches the web through a search API, and extracts job details from JSON-LD data. Old and already-sent jobs are filtered out by code, and a second LLM call scores how well each job fits before the results are posted to Discord. AI is used in only 2 of 8 steps to keep it cheap, fast, and predictable.",
+    stack: [
+      { name: "Bun" },
+      { name: "TypeScript" },
+      { name: "discord.js" },
+      { name: "DeepSeek (DeepInfra)" },
+      { name: "Serper / Brave Search API" },
+      { name: "JSON Storage" },
+    ],
+    image: "/assets/project/job-agent.png",
+  },
+  {
+    category: "Desktop App",
+    title: "MakeCut – AI Clip Studio",
+    description:
+      "MakeCut is an AI-powered app that turns long videos such as podcasts, livestreams, and webinars into short clips ready for TikTok, Instagram Reels, and YouTube Shorts. Videos are transcribed with Whisper, then an LLM picks 10–20 clip moments with scores and reasons. Users can edit with subtitle templates, hook text, music, and effects, then export in 9:16. Editing and rendering run on the user's laptop with a custom FFmpeg engine, while AI calls go through a credit server so API keys never ship inside the app.",
+    stack: [
+      { name: "Next.js" },
+      { name: "TypeScript" },
+      { name: "Electron" },
+      { name: "FFmpeg" },
+      { name: "Whisper (DeepInfra)" },
+      { name: "DeepSeek (DeepInfra)" },
+      { name: "SQLite" },
+      { name: "Cloudflare Workers + D1" },
+    ],
+    image: "/assets/project/makecut.png",
+  },
+  {
+    category: "Web App",
     title: "Bot Sales AI",
     description:
       "Bot Sales AI is an AI-powered sales assistant platform designed to automate customer interaction, lead qualification, and sales conversion. Integrated with LLM and real-time chat capabilities, it helps businesses increase efficiency in handling inquiries and closing sales automatically.",
