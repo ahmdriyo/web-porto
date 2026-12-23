@@ -6,7 +6,7 @@ const stats = [
     text: "Years Journey as a Software Developer",
   },
   {
-    num: 18,
+    num: 20,
     text: "Independent & Real project completed",
   },
 ];
